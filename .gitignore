@@ -1,0 +1,12 @@
+# virtual env
+mcp_venv/
+
+#server logs
+server_error.log
+
+# python cache
+__pycache__/
+*.py[cod]
+
+# SQLite Database
+server/database/spa.db
